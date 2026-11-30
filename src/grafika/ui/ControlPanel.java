@@ -5,6 +5,7 @@ import grafika.model.Drawing;
 import grafika.model.GShape;
 import grafika.model.ShapeFactory;
 import grafika.model.Tool;
+import grafika.ui.color.ColorToolsFrame;
 
 import javax.swing.Box;
 import javax.swing.BoxLayout;
@@ -50,6 +51,7 @@ public class ControlPanel extends JPanel {
         addButton("Wyczyść wszystko", drawing::clear);
         addButton("Zapisz do pliku…", this::save);
         addButton("Wczytaj z pliku…", this::load);
+        addButton("Kolory: RGB/CMYK, kostka…", () -> new ColorToolsFrame().setVisible(true));
         add(Box.createVerticalGlue());
         add(createHelp());
 
